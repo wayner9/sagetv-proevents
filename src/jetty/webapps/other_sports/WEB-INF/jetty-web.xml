@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <!DOCTYPE Configure PUBLIC "-//Jetty//Configure//EN" "http://www.eclipse.org/jetty/configure_9_0.dtd">
 <!-- Other Sports Events: adds an entry to the SageTV Web Applications page (/apps).
+     No pluginid here on purpose: with one, /apps shows the plugin name (Pro Sports Events) instead of this display-name.
      The page itself is served by the SageTV Web Interface at /sage/proevents/other_sports.groovy -->
 <Configure class="org.eclipse.jetty.webapp.WebAppContext">
 	<Set name="contextPath">/other_sports</Set>
-	<Call name="setAttribute"><Arg>pluginid</Arg><Arg>proevents</Arg></Call>
 	<Call name="setAttribute"><Arg>webpage</Arg><Arg></Arg></Call>
-	<Call name="setAttribute"><Arg>version</Arg><Arg>1.1.0</Arg></Call>
+	<Call name="setAttribute"><Arg>version</Arg><Arg>1.1.1</Arg></Call>
 </Configure>
