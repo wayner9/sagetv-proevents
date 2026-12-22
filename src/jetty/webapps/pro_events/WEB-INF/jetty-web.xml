@@ -6,5 +6,5 @@
 	<Set name="contextPath">/pro_events</Set>
 	<Call name="setAttribute"><Arg>pluginid</Arg><Arg>proevents</Arg></Call>
 	<Call name="setAttribute"><Arg>webpage</Arg><Arg></Arg></Call>
-	<Call name="setAttribute"><Arg>version</Arg><Arg>1.1.0</Arg></Call>
+	<Call name="setAttribute"><Arg>version</Arg><Arg>1.1.1</Arg></Call>
 </Configure>
